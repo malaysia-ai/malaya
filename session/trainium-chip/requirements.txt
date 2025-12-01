@@ -51,7 +51,7 @@ exceptiongroup==1.2.0
 executing==2.0.1
 fastjsonschema==2.19.1
 filelock==3.13.1
-fonttools==4.43.1
+fonttools==4.61.0
 frozenlist==1.4.1
 fsspec==2023.10.0
 gevent==23.9.1
