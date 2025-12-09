@@ -765,7 +765,7 @@ class T2TModel(base.Layer):
 
             # Ensure that target.modality_loss() supports "weights_fn" keyword
             # argument. If it doesn't and "weights" is specified, raise an exception.
-            argument_names = inspect.getargspec(loss).args
+            argument_names = inspect.getfullargspec(loss).args
             if 'weights_fn' not in argument_names:
                 raise ValueError(
                     "Explicit 'weights' given but default loss for modality doesn't "
@@ -2335,7 +2335,7 @@ def create_tpu_eval_metrics_fn(problem, model_hparams):
                     logits, labels, features, weights_fn = weights_fn
                 ):
                     kwargs = {}
-                    args, _, keywords, _ = inspect.getargspec(metric_fn)
+                    args, _, keywords, _ = inspect.getfullargspec(metric_fn)
                     if ('features' in args) or keywords:
                         kwargs['features'] = features
 
@@ -2364,7 +2364,7 @@ def create_tpu_eval_metrics_fn(problem, model_hparams):
 
             def wrapped_metric_fn(logits, labels, features):
                 kwargs = {}
-                args, _, keywords, _ = inspect.getargspec(metric_fn)
+                args, _, keywords, _ = inspect.getfullargspec(metric_fn)
                 if ('features' in args) or keywords:
                     kwargs['features'] = features
 
