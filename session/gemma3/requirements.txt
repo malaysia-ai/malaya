@@ -53,7 +53,7 @@ einops==0.8.1
 entrypoints==0.4
 exceptiongroup==1.2.2
 fastjsonschema==2.21.1
-filelock==3.18.0
+filelock==3.20.3
 fonttools==4.29.1
 fqdn==1.5.1
 fs==2.4.12
