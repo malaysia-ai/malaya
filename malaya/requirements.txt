@@ -1,0 +1,14 @@
+dateparser
+scikit-learn>=1.2
+requests
+unidecode
+numpy
+scipy
+ftfy
+networkx
+sentencepiece
+tqdm
+malaya-boilerplate>=0.0.25
+regex
+transformers
+num2words
